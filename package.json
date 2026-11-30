@@ -1,6 +1,6 @@
 {
   "name": "groundmail-nodemailer",
-  "version": "0.15.54",
+  "version": "0.15.55",
   "description": "Nodemailer transport for Groundmail (HTTP API, not SMTP)",
   "license": "MIT",
   "type": "module",
@@ -46,14 +46,14 @@
     "groundmail": ">=0.13.0"
   },
   "dependencies": {
-    "groundmail": "0.59.1"
+    "groundmail": "0.60.0"
   },
   "devDependencies": {
     "@types/nodemailer": "^8.0.2",
-    "nodemailer": "^10.6.0",
+    "nodemailer": "^10.6.1",
     "tsup": "^9.0.0",
     "typescript": "^6.0.3",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   },
   "scripts": {
     "build": "tsup src/index.ts --format esm --dts --external groundmail --external nodemailer --clean",
