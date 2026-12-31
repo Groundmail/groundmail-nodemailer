@@ -1,6 +1,6 @@
 {
   "name": "groundmail-nodemailer",
-  "version": "0.15.71",
+  "version": "0.15.72",
   "description": "Nodemailer transport for Groundmail (HTTP API, not SMTP)",
   "license": "MIT",
   "type": "module",
@@ -46,7 +46,7 @@
     "groundmail": ">=0.13.0"
   },
   "dependencies": {
-    "groundmail": "0.69.0"
+    "groundmail": "0.70.0"
   },
   "devDependencies": {
     "@types/nodemailer": "^8.0.2",
